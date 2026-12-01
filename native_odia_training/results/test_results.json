@@ -1,0 +1,232 @@
+{
+  "test_file_sha256": "3e37791824ed6edecb8538f81b879d545aa4b80cd03db7611df9d352914c3c9e",
+  "threshold_used": 0.9,
+  "results": {
+    "Fine-tuned IndicLID ensemble (FTR + BERT, threshold 0.9)": {
+      "n": 800,
+      "accuracy": 91.625,
+      "macro_f1": 63.23504194360421,
+      "balanced_accuracy": 64.53222703222703,
+      "odia_precision": 96.11780455153949,
+      "odia_recall": 94.97354497354497,
+      "odia_f1": 95.54224883566201,
+      "reject_precision": 28.30188679245283,
+      "reject_recall": 34.090909090909086,
+      "reject_f1": 30.927835051546392,
+      "confusion": {
+        "odia_as_odia": 718,
+        "odia_as_reject": 38,
+        "reject_as_odia": 29,
+        "reject_as_reject": 15
+      },
+      "odia_recall_on_756_valid_rows": 94.97354497354497,
+      "escalated_to_bert_pct": 19.375
+    },
+    "Fine-tuned IndicLID-FTR alone": {
+      "n": 800,
+      "accuracy": 91.0,
+      "macro_f1": 58.482297312882025,
+      "balanced_accuracy": 58.850408850408854,
+      "odia_precision": 95.47872340425532,
+      "odia_recall": 94.97354497354497,
+      "odia_f1": 95.22546419098144,
+      "reject_precision": 20.833333333333336,
+      "reject_recall": 22.727272727272727,
+      "reject_f1": 21.73913043478261,
+      "confusion": {
+        "odia_as_odia": 718,
+        "odia_as_reject": 38,
+        "reject_as_odia": 34,
+        "reject_as_reject": 10
+      },
+      "odia_recall_on_756_valid_rows": 94.97354497354497
+    },
+    "Fine-tuned IndicLID-BERT alone": {
+      "n": 800,
+      "accuracy": 85.5,
+      "macro_f1": 57.333333333333336,
+      "balanced_accuracy": 63.43193843193844,
+      "odia_precision": 96.10951008645533,
+      "odia_recall": 88.22751322751323,
+      "odia_f1": 92.0,
+      "reject_precision": 16.037735849056602,
+      "reject_recall": 38.63636363636363,
+      "reject_f1": 22.666666666666664,
+      "confusion": {
+        "odia_as_odia": 667,
+        "odia_as_reject": 89,
+        "reject_as_odia": 27,
+        "reject_as_reject": 17
+      },
+      "odia_recall_on_756_valid_rows": 88.22751322751323
+    },
+    "Published IndicLID ensemble @0.6, no training": {
+      "n": 800,
+      "accuracy": 87.625,
+      "macro_f1": 50.42284555339247,
+      "balanced_accuracy": 50.64333814333815,
+      "odia_precision": 94.57259158751697,
+      "odia_recall": 92.1957671957672,
+      "odia_f1": 93.36905559276624,
+      "reject_precision": 6.349206349206349,
+      "reject_recall": 9.090909090909092,
+      "reject_f1": 7.476635514018691,
+      "confusion": {
+        "odia_as_odia": 697,
+        "odia_as_reject": 59,
+        "reject_as_odia": 40,
+        "reject_as_reject": 4
+      },
+      "odia_recall_on_756_valid_rows": 92.1957671957672,
+      "escalated_to_bert_pct": 4.5
+    },
+    "Published IndicLID-FTR, no training": {
+      "n": 800,
+      "accuracy": 89.0,
+      "macro_f1": 50.269842615354186,
+      "balanced_accuracy": 50.3006253006253,
+      "odia_precision": 94.53333333333333,
+      "odia_recall": 93.78306878306879,
+      "odia_f1": 94.15670650730412,
+      "reject_precision": 6.0,
+      "reject_recall": 6.8181818181818175,
+      "reject_f1": 6.382978723404255,
+      "confusion": {
+        "odia_as_odia": 709,
+        "odia_as_reject": 47,
+        "reject_as_odia": 41,
+        "reject_as_reject": 3
+      },
+      "odia_recall_on_756_valid_rows": 93.78306878306879
+    },
+    "Published IndicLID-BERT, no training": {
+      "n": 800,
+      "accuracy": 50.625,
+      "macro_f1": 39.66229982108726,
+      "balanced_accuracy": 61.03294853294854,
+      "odia_precision": 96.88311688311688,
+      "odia_recall": 49.338624338624335,
+      "odia_f1": 65.38124452234881,
+      "reject_precision": 7.710843373493977,
+      "reject_recall": 72.72727272727273,
+      "reject_f1": 13.943355119825709,
+      "confusion": {
+        "odia_as_odia": 373,
+        "odia_as_reject": 383,
+        "reject_as_odia": 12,
+        "reject_as_reject": 32
+      },
+      "odia_recall_on_756_valid_rows": 49.338624338624335
+    },
+    "Majority class (always valid Odia)": {
+      "n": 800,
+      "accuracy": 94.5,
+      "macro_f1": 48.58611825192802,
+      "balanced_accuracy": 50.0,
+      "odia_precision": 94.5,
+      "odia_recall": 100.0,
+      "odia_f1": 97.17223650385604,
+      "reject_precision": 0.0,
+      "reject_recall": 0.0,
+      "reject_f1": 0.0,
+      "confusion": {
+        "odia_as_odia": 756,
+        "odia_as_reject": 0,
+        "reject_as_odia": 44,
+        "reject_as_reject": 0
+      },
+      "odia_recall_on_756_valid_rows": 100.0
+    }
+  },
+  "bootstrap_ci95": {
+    "Fine-tuned IndicLID ensemble (FTR + BERT, threshold 0.9)": {
+      "accuracy": [
+        89.625,
+        93.5
+      ],
+      "macro_f1": [
+        56.98869304686249,
+        69.00171627189698
+      ],
+      "odia_f1": [
+        94.43326626425217,
+        96.57917184694018
+      ],
+      "reject_recall": [
+        20.0,
+        47.82608695652174
+      ]
+    },
+    "Fine-tuned IndicLID-FTR alone": {
+      "accuracy": [
+        89.0,
+        92.875
+      ],
+      "macro_f1": [
+        52.906548933039,
+        64.46259473235773
+      ],
+      "odia_f1": [
+        94.08602150537635,
+        96.25738673670389
+      ],
+      "reject_recall": [
+        11.11111111111111,
+        35.855607966456986
+      ]
+    }
+  },
+  "paired_differences": {
+    "macro_f1: headline minus Published IndicLID ensemble @0.6, no training": {
+      "point": 12.812196390211724,
+      "ci95": [
+        5.749729017710313,
+        19.30686107746215
+      ],
+      "share_of_resamples_le_0": 0.0005
+    },
+    "macro_f1: headline minus Majority class (always valid Odia)": {
+      "point": 14.648923691676174,
+      "ci95": [
+        8.131042382436519,
+        20.56656314572386
+      ],
+      "share_of_resamples_le_0": 0.0
+    },
+    "macro_f1: headline minus Fine-tuned IndicLID-FTR alone": {
+      "point": 4.7527446307221695,
+      "ci95": [
+        -1.1156196264104048,
+        10.949988402206413
+      ],
+      "share_of_resamples_le_0": 0.0565
+    }
+  },
+  "slices_headline": {
+    "roman": {
+      "n": 681,
+      "n_reject": 32,
+      "accuracy": 92.51101321585902
+    },
+    "mixed": {
+      "n": 119,
+      "n_reject": 12,
+      "accuracy": 86.5546218487395
+    },
+    "<5 words": {
+      "n": 194,
+      "n_reject": 17,
+      "accuracy": 90.72164948453609
+    },
+    "5-9 words": {
+      "n": 314,
+      "n_reject": 13,
+      "accuracy": 91.71974522292994
+    },
+    ">=10 words": {
+      "n": 292,
+      "n_reject": 14,
+      "accuracy": 92.12328767123287
+    }
+  }
+}
