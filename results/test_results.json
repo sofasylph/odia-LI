@@ -1,0 +1,267 @@
+{
+  "test_file_sha256": "3e37791824ed6edecb8538f81b879d545aa4b80cd03db7611df9d352914c3c9e",
+  "threshold_used": 0.6,
+  "results": {
+    "Task 3 ensemble (FTR + BERT, threshold 0.6)": {
+      "n": 800,
+      "accuracy": 94.25,
+      "macro_f1": 58.85325819580483,
+      "balanced_accuracy": 56.28908128908129,
+      "odia_precision": 95.16539440203562,
+      "odia_recall": 98.94179894179894,
+      "odia_f1": 97.01686121919585,
+      "reject_precision": 42.857142857142854,
+      "reject_recall": 13.636363636363635,
+      "reject_f1": 20.689655172413794,
+      "confusion": {
+        "odia_as_odia": 748,
+        "odia_as_reject": 8,
+        "reject_as_odia": 38,
+        "reject_as_reject": 6
+      },
+      "odia_recall_on_756_valid_rows": 98.94179894179894,
+      "escalated_to_bert_pct": 0.375
+    },
+    "Task 3 FTR alone": {
+      "n": 800,
+      "accuracy": 94.25,
+      "macro_f1": 58.85325819580483,
+      "balanced_accuracy": 56.28908128908129,
+      "odia_precision": 95.16539440203562,
+      "odia_recall": 98.94179894179894,
+      "odia_f1": 97.01686121919585,
+      "reject_precision": 42.857142857142854,
+      "reject_recall": 13.636363636363635,
+      "reject_f1": 20.689655172413794,
+      "confusion": {
+        "odia_as_odia": 748,
+        "odia_as_reject": 8,
+        "reject_as_odia": 38,
+        "reject_as_reject": 6
+      },
+      "odia_recall_on_756_valid_rows": 98.94179894179894
+    },
+    "Task 3 BERT alone": {
+      "n": 800,
+      "accuracy": 75.375,
+      "macro_f1": 52.20636176994156,
+      "balanced_accuracy": 64.496151996152,
+      "odia_precision": 96.50582362728785,
+      "odia_recall": 76.71957671957672,
+      "odia_f1": 85.48268238761975,
+      "reject_precision": 11.557788944723619,
+      "reject_recall": 52.27272727272727,
+      "reject_f1": 18.930041152263374,
+      "confusion": {
+        "odia_as_odia": 580,
+        "odia_as_reject": 176,
+        "reject_as_odia": 21,
+        "reject_as_reject": 23
+      },
+      "odia_recall_on_756_valid_rows": 76.71957671957672
+    },
+    "Published IndicLID ensemble @0.6, no training": {
+      "n": 800,
+      "accuracy": 87.625,
+      "macro_f1": 50.42284555339247,
+      "balanced_accuracy": 50.64333814333815,
+      "odia_precision": 94.57259158751697,
+      "odia_recall": 92.1957671957672,
+      "odia_f1": 93.36905559276624,
+      "reject_precision": 6.349206349206349,
+      "reject_recall": 9.090909090909092,
+      "reject_f1": 7.476635514018691,
+      "confusion": {
+        "odia_as_odia": 697,
+        "odia_as_reject": 59,
+        "reject_as_odia": 40,
+        "reject_as_reject": 4
+      },
+      "odia_recall_on_756_valid_rows": 92.1957671957672,
+      "escalated_to_bert_pct": 4.5
+    },
+    "Published IndicLID-FTR, no training": {
+      "n": 800,
+      "accuracy": 89.0,
+      "macro_f1": 50.269842615354186,
+      "balanced_accuracy": 50.3006253006253,
+      "odia_precision": 94.53333333333333,
+      "odia_recall": 93.78306878306879,
+      "odia_f1": 94.15670650730412,
+      "reject_precision": 6.0,
+      "reject_recall": 6.8181818181818175,
+      "reject_f1": 6.382978723404255,
+      "confusion": {
+        "odia_as_odia": 709,
+        "odia_as_reject": 47,
+        "reject_as_odia": 41,
+        "reject_as_reject": 3
+      },
+      "odia_recall_on_756_valid_rows": 93.78306878306879
+    },
+    "Published IndicLID-BERT, no training": {
+      "n": 800,
+      "accuracy": 50.625,
+      "macro_f1": 39.66229982108726,
+      "balanced_accuracy": 61.03294853294854,
+      "odia_precision": 96.88311688311688,
+      "odia_recall": 49.338624338624335,
+      "odia_f1": 65.38124452234881,
+      "reject_precision": 7.710843373493977,
+      "reject_recall": 72.72727272727273,
+      "reject_f1": 13.943355119825709,
+      "confusion": {
+        "odia_as_odia": 373,
+        "odia_as_reject": 383,
+        "reject_as_odia": 12,
+        "reject_as_reject": 32
+      },
+      "odia_recall_on_756_valid_rows": 49.338624338624335
+    },
+    "Majority class (always valid Odia)": {
+      "n": 800,
+      "accuracy": 94.5,
+      "macro_f1": 48.58611825192802,
+      "balanced_accuracy": 50.0,
+      "odia_precision": 94.5,
+      "odia_recall": 100.0,
+      "odia_f1": 97.17223650385604,
+      "reject_precision": 0.0,
+      "reject_recall": 0.0,
+      "reject_f1": 0.0,
+      "confusion": {
+        "odia_as_odia": 756,
+        "odia_as_reject": 0,
+        "reject_as_odia": 44,
+        "reject_as_reject": 0
+      },
+      "odia_recall_on_756_valid_rows": 100.0
+    },
+    "Task 1 FTR (benchmark-trained), applied unchanged": {
+      "n": 800,
+      "accuracy": 45.875,
+      "macro_f1": 36.38422167086915,
+      "balanced_accuracy": 55.30904280904281,
+      "odia_precision": 95.75070821529745,
+      "odia_recall": 44.70899470899471,
+      "odia_f1": 60.95581605049594,
+      "reject_precision": 6.487695749440715,
+      "reject_recall": 65.9090909090909,
+      "reject_f1": 11.812627291242363,
+      "confusion": {
+        "odia_as_odia": 338,
+        "odia_as_reject": 418,
+        "reject_as_odia": 15,
+        "reject_as_reject": 29
+      },
+      "odia_recall_on_756_valid_rows": 44.70899470899471
+    }
+  },
+  "bootstrap_ci95": {
+    "Task 3 ensemble (FTR + BERT, threshold 0.6)": {
+      "accuracy": [
+        92.625,
+        95.75
+      ],
+      "macro_f1": [
+        51.78898747737302,
+        65.82105244640036
+      ],
+      "odia_f1": [
+        96.14126880313931,
+        97.81491002570694
+      ],
+      "reject_recall": [
+        4.25531914893617,
+        24.390243902439025
+      ],
+      "odia_recall": [
+        98.1456953642384,
+        99.60266214653632
+      ]
+    },
+    "Task 3 FTR alone": {
+      "accuracy": [
+        92.625,
+        95.75
+      ],
+      "macro_f1": [
+        51.69730309942305,
+        65.68374047228852
+      ],
+      "odia_f1": [
+        96.14114245306736,
+        97.81491002570694
+      ],
+      "reject_recall": [
+        4.25531914893617,
+        24.390243902439025
+      ],
+      "odia_recall": [
+        98.13829787234043,
+        99.6042216358839
+      ]
+    }
+  },
+  "paired_differences": {
+    "macro_f1: headline minus Task 3 FTR alone": {
+      "point": 0.0,
+      "ci95": [
+        -0.6067911367995669,
+        0.6560633756469869
+      ],
+      "share_of_resamples_le_0": 0.6485
+    },
+    "macro_f1: headline minus Published IndicLID ensemble @0.6, no training": {
+      "point": 8.430412642412342,
+      "ci95": [
+        -0.06970823387615005,
+        16.577915220724528
+      ],
+      "share_of_resamples_le_0": 0.0255
+    },
+    "macro_f1: headline minus Majority class (always valid Odia)": {
+      "point": 10.267139943876792,
+      "ci95": [
+        3.200981530754279,
+        17.0976222203605
+      ],
+      "share_of_resamples_le_0": 0.0025
+    },
+    "macro_f1: headline minus Task 1 FTR (benchmark-trained), applied unchanged": {
+      "point": 22.46903652493566,
+      "ci95": [
+        15.357498732609193,
+        29.5409999914492
+      ],
+      "share_of_resamples_le_0": 0.0
+    }
+  },
+  "slices_headline": {
+    "roman": {
+      "n": 681,
+      "n_reject": 32,
+      "accuracy": 94.86049926578562
+    },
+    "mixed": {
+      "n": 119,
+      "n_reject": 12,
+      "accuracy": 90.75630252100841
+    },
+    "<5 words": {
+      "n": 194,
+      "n_reject": 17,
+      "accuracy": 91.23711340206185
+    },
+    "5-9 words": {
+      "n": 314,
+      "n_reject": 13,
+      "accuracy": 95.85987261146497
+    },
+    ">=10 words": {
+      "n": 292,
+      "n_reject": 14,
+      "accuracy": 94.52054794520548
+    }
+  }
+}

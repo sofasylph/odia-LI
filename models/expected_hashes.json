@@ -1,0 +1,5 @@
+{
+ "ftr_bin_sha256": "35329ce5bc13fc9cb53ec96d622041da08acbe92fff385ecaad538957f58bfe6",
+ "bert_state_dict_sha256": "096194746b0cedbb6485e5b9f7dca1a82c2a3f98ed98288cea617497fc5e6f42",
+ "bert_hash_covers": "all keys of the published state dict with the delta applied, sorted, name + raw bytes"
+}
