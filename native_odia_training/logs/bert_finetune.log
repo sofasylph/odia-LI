@@ -1,0 +1,12 @@
+train 961 -> balanced 1802 {'other': 901, 'ori': 901} | validation 240
+zero-shot published BERT on validation: macroF1 44.09 acc 55.00 odia R 52.89 reject R 86.67 (29s)
+  epoch 1: loss 1.5437  valid macroF1  54.08  acc  75.00  odia R  76.00  reject R  60.00  (215s)
+  epoch 2: loss 0.6161  valid macroF1  56.84  acc  78.75  odia R  80.00  reject R  60.00  (387s)
+  epoch 3: loss 0.4762  valid macroF1  57.95  acc  84.58  odia R  87.56  reject R  40.00  (554s)
+  epoch 4: loss 0.3840  valid macroF1  59.41  acc  84.58  odia R  87.11  reject R  46.67  (715s)
+  epoch 5: loss 0.3219  valid macroF1  58.33  acc  85.00  odia R  88.00  reject R  40.00  (871s)
+  epoch 6: loss 0.2835  valid macroF1  58.25  acc  86.67  odia R  90.22  reject R  33.33  (1028s)
+  epoch 7: loss 0.2323  valid macroF1  58.85  acc  89.17  odia R  93.33  reject R  26.67  (1177s)
+  early stop: no validation improvement for 3 epochs
+SELECTED: {'epoch': 4, 'train_loss': 0.3840036884995929, 'steps': 57, 'macro_f1': 59.413135883724124, 'accuracy': 84.58333333333333, 'odia_recall': np.float64(87.1111111111111), 'reject_recall': np.float64(46.666666666666664)}
+done in 1179s

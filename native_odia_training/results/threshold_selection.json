@@ -1,0 +1,87 @@
+{
+  "rule": "max validation macro F1; ties -> lower threshold",
+  "grid": [
+    {
+      "threshold": 0.0,
+      "escalated_pct": 0.0,
+      "macro_f1": 68.80495450722532,
+      "accuracy": 92.91666666666667,
+      "odia_recall": 96.44444444444444,
+      "reject_recall": 40.0
+    },
+    {
+      "threshold": 0.5,
+      "escalated_pct": 1.6666666666666667,
+      "macro_f1": 71.53507285665877,
+      "accuracy": 94.16666666666667,
+      "odia_recall": 97.77777777777777,
+      "reject_recall": 40.0
+    },
+    {
+      "threshold": 0.6,
+      "escalated_pct": 5.416666666666667,
+      "macro_f1": 64.91228070175438,
+      "accuracy": 93.33333333333333,
+      "odia_recall": 97.77777777777777,
+      "reject_recall": 26.666666666666668
+    },
+    {
+      "threshold": 0.7,
+      "escalated_pct": 9.583333333333334,
+      "macro_f1": 69.2982456140351,
+      "accuracy": 94.16666666666667,
+      "odia_recall": 98.22222222222223,
+      "reject_recall": 33.33333333333333
+    },
+    {
+      "threshold": 0.8,
+      "escalated_pct": 11.666666666666666,
+      "macro_f1": 69.2982456140351,
+      "accuracy": 94.16666666666667,
+      "odia_recall": 98.22222222222223,
+      "reject_recall": 33.33333333333333
+    },
+    {
+      "threshold": 0.9,
+      "escalated_pct": 17.083333333333332,
+      "macro_f1": 74.49104733872946,
+      "accuracy": 94.58333333333333,
+      "odia_recall": 97.77777777777777,
+      "reject_recall": 46.666666666666664
+    },
+    {
+      "threshold": 0.95,
+      "escalated_pct": 21.25,
+      "macro_f1": 72.47495985931647,
+      "accuracy": 93.75,
+      "odia_recall": 96.88888888888889,
+      "reject_recall": 46.666666666666664
+    },
+    {
+      "threshold": 0.99,
+      "escalated_pct": 38.75,
+      "macro_f1": 72.3408582468985,
+      "accuracy": 92.91666666666667,
+      "odia_recall": 95.55555555555556,
+      "reject_recall": 53.333333333333336
+    },
+    {
+      "threshold": 1.01,
+      "escalated_pct": 89.16666666666667,
+      "macro_f1": 62.96296296296296,
+      "accuracy": 86.66666666666667,
+      "odia_recall": 88.88888888888889,
+      "reject_recall": 53.333333333333336
+    }
+  ],
+  "selected_threshold": 0.9,
+  "selected": {
+    "threshold": 0.9,
+    "escalated_pct": 17.083333333333332,
+    "macro_f1": 74.49104733872946,
+    "accuracy": 94.58333333333333,
+    "odia_recall": 97.77777777777777,
+    "reject_recall": 46.666666666666664
+  },
+  "bert_saved_weights_reproduce_selected_epoch": true
+}

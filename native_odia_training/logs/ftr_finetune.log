@@ -1,0 +1,22 @@
+published FTR: dim=8 wordNgrams=4 bucket=4490508 nwords=2653127 labels=22
+train 961 -> balanced 1802 {'other': 901, 'ori': 901} | validation 240
+reimplementation vs published fastText: {'rows_checked': 1201, 'top1_label_agreement_pct': 100.0, 'max_abs_prob_diff': 4.172325134277344e-07, 'hidden_vector_max_abs_diff_row0': 7.450580596923828e-09}
+zero-shot published FTR on validation: macroF1 53.44 acc 88.75 reject recall 13.33
+  lr 0.01  epochs 1   valid macroF1  52.34  acc  75.42  odia R  77.33  reject R  46.67  (7s)
+  lr 0.01  epochs 2   valid macroF1  52.54  acc  74.17  odia R  75.56  reject R  53.33  (8s)
+  lr 0.01  epochs 3   valid macroF1  55.15  acc  77.92  odia R  79.56  reject R  53.33  (10s)
+  lr 0.01  epochs 5   valid macroF1  56.86  acc  81.67  odia R  84.00  reject R  46.67  (13s)
+  lr 0.01  epochs 10  valid macroF1  61.53  acc  86.67  odia R  89.33  reject R  46.67  (20s)
+  lr 0.05  epochs 1   valid macroF1  59.57  acc  83.33  odia R  85.33  reject R  53.33  (20s)
+  lr 0.05  epochs 2   valid macroF1  62.96  acc  87.92  odia R  90.67  reject R  46.67  (22s)
+  lr 0.05  epochs 3   valid macroF1  65.11  acc  89.58  odia R  92.44  reject R  46.67  (24s)
+  lr 0.05  epochs 5   valid macroF1  65.83  acc  91.25  odia R  94.67  reject R  40.00  (27s)
+  lr 0.05  epochs 10  valid macroF1  68.00  acc  92.50  odia R  96.00  reject R  40.00  (31s)
+  lr 0.1   epochs 1   valid macroF1  64.97  acc  88.33  odia R  90.67  reject R  53.33  (32s)
+  lr 0.1   epochs 2   valid macroF1  68.00  acc  92.50  odia R  96.00  reject R  40.00  (33s)
+  lr 0.1   epochs 3   valid macroF1  68.80  acc  92.92  odia R  96.44  reject R  40.00  (34s)
+  lr 0.1   epochs 5   valid macroF1  68.35  acc  93.75  odia R  97.78  reject R  33.33  (37s)
+  lr 0.1   epochs 10  valid macroF1  61.89  acc  93.33  odia R  98.22  reject R  20.00  (43s)
+SELECTED: {'lr': 0.1, 'epochs': 3, 'macro_f1': 68.80495450722532, 'accuracy': 92.91666666666667, 'balanced_accuracy': np.float64(68.22222222222223), 'odia_recall': np.float64(96.44444444444444), 'reject_recall': np.float64(40.0)}
+saved .bin reproduces the fine-tuned PyTorch model: {'top1_agreement_pct': 100.0, 'max_abs_prob_diff': 2.980232238769531e-07}
+done in 48s

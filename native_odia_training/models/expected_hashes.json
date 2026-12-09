@@ -1,0 +1,5 @@
+{
+ "ftr_bin_sha256": "00e30426f53b32bdaa521a3b6c94e804b27b95f10c2824f9391bed7275a2839f",
+ "bert_state_dict_sha256": "19c97c2e39a1a9018837b12cae9f52c4017acab670c23302f16e2211c04392c0",
+ "note": "BERT hash covers the published checkpoint's keys (incl. bert.embeddings.position_ids) with the delta applied"
+}
